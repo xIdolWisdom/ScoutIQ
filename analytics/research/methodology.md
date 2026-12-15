@@ -53,6 +53,14 @@ threshold dependent on the pass's starting x-coordinate:
 | 40 <= x < 80 | 10 units |
 | 80 <= x < 102 | 5 units |
 
+Goal-distance reduction is measured using Euclidean
+distance to the opposition goal center at (120, 40)
+on the standardized 120 × 80 pitch coordinate system.
+
+Passes beginning at x >= 102 are excluded from
+Progressive Pass V2 qualification.
+
+
 Progressive attempts include unsuccessful qualifying
 passes. Completed progressive passes require successful
 completion.
@@ -137,6 +145,28 @@ The original research also includes team-cluster
 bootstrap analysis of expected-threat relationships,
 but these findings do not establish predictive validity.
 
+Subsequent research validation examined eight
+alternative weighting scenarios across the 102
+La Liga player-club profiles.
+
+| Sensitivity Measure | Result |
+|---|---:|
+| Minimum top-10 retention | 9/10 |
+| Minimum Spearman rank correlation | 0.995304 |
+| Maximum mean absolute rank movement | 1.9118 |
+| Maximum individual rank movement | 9 |
+
+Additionally, 102 La Liga analytical reports
+underwent 1,836 source-value validation checks,
+with zero detected mismatches.
+
+These results demonstrate ranking stability under
+the evaluated weighting scenarios and computational
+consistency within the audited research scope.
+They do not establish predictive accuracy or
+external scouting validity.
+
+
 ## 8. Research Limitations
 
 - Passing Index V2 measures passing characteristics,
@@ -165,5 +195,10 @@ outputs.
 A Day 10 reproducibility manifest records SHA-256
 checksums for nine frozen research artifacts.
 
-This document is a research methodology draft and
-has not yet been published to the ScoutIQ repository.
+
+This document describes the frozen ScoutIQ Analytics
+research methodology and its documented validation
+procedures.
+
+The underlying event data remains subject to
+StatsBomb's applicable terms and conditions.
