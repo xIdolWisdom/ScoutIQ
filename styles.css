@@ -105,3 +105,124 @@
     font-size: 44px;
   }
 }
+
+
+/* ============================================================
+   SCOUTIQ — FINAL PRESENTATION REFINEMENTS
+   Improved readability, contrast, and content consistency.
+   ============================================================ */
+
+/* Vision section paragraph consistency */
+
+.about-top > p:not(.kicker) {
+    max-width: 650px;
+    color: #b1c0b3;
+    font-size: 15px;
+    line-height: 1.85;
+    margin: 20px auto 0;
+}
+
+/* Improve dashboard readability */
+
+.dashboard-toolbar label {
+    font-size: 11px;
+    color: #b8c9b8;
+}
+
+.stat-tile > span {
+    font-size: 10px;
+    color: #b8c9b8;
+}
+
+.stat-tile small {
+    font-size: 11px;
+    color: #a7b9a7;
+}
+
+/* Improve leaderboard readability */
+
+th {
+    font-size: 10px;
+    color: #b1c5b0;
+}
+
+td {
+    font-size: 12px;
+    color: #c6d5c6;
+}
+
+/* Improve player snapshot readability */
+
+.profile-panel > p {
+    font-size: 12px;
+    color: #b1c5b0;
+}
+
+.profile-metric {
+    font-size: 11px;
+}
+
+.panel-heading h4 {
+    font-size: 14px;
+}
+
+/* Make demonstration disclosures more readable */
+
+.table-note {
+    font-size: 11px;
+    color: #a7b9a7;
+    line-height: 1.7;
+}
+
+.demo-pill {
+    font-size: 10px;
+}
+
+/* Research statistics */
+
+.research-metric span {
+    font-size: 11px;
+    color: #b8c9b8;
+    line-height: 1.6;
+}
+
+/* Improve research link separation */
+
+.research-card .text-link {
+    display: flex;
+    width: fit-content;
+    margin-top: 14px;
+}
+
+/* Visible keyboard navigation */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--lime);
+    outline-offset: 4px;
+}
+
+/* Preserve readability on smaller screens */
+
+@media (max-width: 650px) {
+
+    .about-top > p:not(.kicker) {
+        font-size: 14px;
+    }
+
+    .demo-pill {
+        font-size: 9px;
+        letter-spacing: 0.5px;
+    }
+
+    td {
+        font-size: 11px;
+    }
+
+    .research-metric span {
+        font-size: 10px;
+    }
+}
+
