@@ -110,6 +110,32 @@ Pearson correlations of -0.451 in La Liga and
 
 These associations do not establish predictive validity.
 
+## Finding 7 — Ranking Stability Under Alternative Weights
+
+Eight alternative weighting scenarios were evaluated
+across 102 La Liga player-club profiles.
+
+| Sensitivity Measure | Result |
+|---|---:|
+| Minimum top-10 retention | 9/10 |
+| Minimum Spearman rank correlation | 0.995304 |
+| Maximum mean absolute rank movement | 1.9118 |
+| Maximum individual rank movement | 9 |
+
+The results indicate that the published La Liga
+rankings remained relatively stable under the
+evaluated alternative weighting scenarios.
+
+Additionally, 102 La Liga analytical reports
+underwent 1,836 source-value validation checks,
+with zero detected mismatches.
+
+These findings demonstrate computational consistency
+and sensitivity characteristics within the evaluated
+research scope. They do not establish optimal
+component weights, predictive accuracy, or
+external scouting validity.
+
 ## Player Case Studies
 
 ### Toni Kroos — High Performance and Narrower Uncertainty
@@ -212,5 +238,9 @@ has not yet been independently demonstrated.
 
 Research uses StatsBomb open event data.
 
-This document is an unpublished research findings
-draft prepared during ScoutIQ Day 15.
+This document summarizes the frozen ScoutIQ Analytics
+research findings and subsequent validation results.
+
+The underlying event data remains subject to
+StatsBomb's applicable terms and conditions.
+
