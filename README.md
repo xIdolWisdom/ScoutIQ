@@ -1,100 +1,131 @@
-[README.md](https://github.com/user-attachments/files/34395396/README.md)
+
 # ScoutIQ
 
-**Research-driven soccer scouting analytics and experimental sports technology.**
+**Research-driven soccer scouting analytics and player intelligence.**
 
-ScoutIQ is a soccer analytics portfolio project exploring how
-event data, statistical modeling, and interactive applications
-can support player evaluation.
+ScoutIQ is a soccer analytics research platform that combines data engineering, applied statistics, and interactive software to support contextual player evaluation.
 
-The project currently consists of a deployed analytics
-application and a separate experimental hardware concept.
+The project explores how historical soccer event data can be transformed into meaningful scouting insights through advanced passing metrics, role-adjusted performance evaluation, and statistical validation.
 
 ## Explore ScoutIQ
 
-- **Project website:** https://xidolwisdom.github.io/ScoutIQ/
-- **Live Analytics dashboard:** https://scoutiq-analytics.streamlit.app/
-- **Analytics documentation:** [analytics/README.md](analytics/README.md)
+- **Project website:** [ScoutIQ](https://xidolwisdom.github.io/ScoutIQ/)
+- **Live Analytics dashboard:** [Launch ScoutIQ Analytics](https://scoutiq-analytics.streamlit.app/)
+- **Analytics documentation:** [Application Documentation](analytics/README.md)
 - **Research methodology:** [Methodology](analytics/research/methodology.md)
 - **Research findings:** [Findings](analytics/research/findings.md)
 
+## Research at a Glance
+
+| Research Metric | Result |
+| --- | ---: |
+| Historical player-club profiles | 200 |
+| Leagues studied | 2 |
+| La Liga profiles | 102 |
+| Premier League profiles | 98 |
+| Independently reconstructed index scores | 200/200 |
+| Bootstrap replicates per profile | 10,000 |
+| Weight sensitivity scenarios | 8 |
+| La Liga analytical reports | 102 |
+| Source-value validation checks | 1,836 |
+| Source-value mismatches | 0 |
+
 ## ScoutIQ Analytics
 
-A Python and Streamlit scouting application built using
-StatsBomb open event data.
+An interactive Python and Streamlit application built using StatsBomb open event data.
 
-The research dataset contains 200 player-club profiles
-from the 2015/16 Premier League and La Liga.
+The primary research dataset contains 200 player-club profiles from the 2015/16 Premier League and La Liga seasons.
 
-### Features
+### Core Features
 
-- Passing Index V2 player leaderboards
-- Individual scouting profiles
-- League-specific, role-relative evaluation
-- Bootstrap-based passing accuracy reliability estimates
-- Barcelona longitudinal passing analysis
-- Transparent research methodology and limitations
+- **Scouting Overview:** Explore historical dataset coverage and research scope.
+- **Player Leaderboards:** Discover players through league selection, positional filtering, and role-adjusted rankings.
+- **Individual Player Profiles:** Examine advanced passing metrics, positional stability, and statistical reliability.
+- **Longitudinal Analysis:** Investigate changes in Barcelona midfielders' passing performance across four seasons.
+- **Research and Methodology:** Explore the scoring framework, statistical assumptions, and analytical limitations.
 
-### Passing Index V2
+## Passing Index V2
 
-The index combines four role-relative percentile components:
+Passing Index V2 is a composite scoring framework designed to evaluate midfield passing performance within an appropriate positional and competitive context.
+
+The index combines four weighted, role-relative percentile components:
 
 | Metric | Weight |
-|---|---:|
+| --- | ---: |
 | Progressive completed passes per 90 | 40% |
 | Progressive passing accuracy | 25% |
 | Overall passing accuracy | 15% |
-| Passes per 90 | 20% |
+| Total passes per 90 | 20% |
+| **Total** | **100%** |
 
-Rankings are calculated separately within each league.
-Scores should not be directly compared across leagues.
+Component percentiles are calculated within league-specific positional groups before being combined into a weighted score.
 
-Bootstrap analysis uses 10,000 replicates to estimate
-passing accuracy uncertainty, not uncertainty in
-Passing Index V2 scores or rankings.
+The framework prioritizes effective ball progression while accounting for passing accuracy and involvement.
 
-For detailed scoring, reliability, and reproducibility,
-see the [Research Methodology](analytics/research/methodology.md).
-For descriptive results and player case studies,
-see the [Research Findings](analytics/research/findings.md).
-For application setup, see the [Analytics README](analytics/README.md).
+Scores represent relative passing performance rather than probabilities, predictions, or comprehensive measures of player quality.
 
-## ScoutIQ Lab
+## Statistical Reliability
 
-ScoutIQ Lab is an experimental sports technology concept
-exploring an ESP32-based passing-drill measurement system.
+ScoutIQ incorporates match-level bootstrap analysis to estimate uncertainty in observed passing accuracy.
 
-ScoutIQ Lab is a separate experimental development track.
-It is not presented as a deployed or validated hardware
-measurement system on the public Analytics website.
+The reliability framework uses 10,000 bootstrap replicates to examine:
 
-Analytics and Lab are separate development tracks.
+- Overall passing accuracy
+- Progressive passing accuracy
+- Observed match coverage
+- Passing sample sizes
+- Bootstrap confidence intervals
 
-## Technology
+Resampling at the match level helps preserve the structure of observations within individual matches.
 
-**Analytics:** Python, Pandas, PyArrow, Streamlit,
-StatsBomb open event data.
+These intervals describe uncertainty in passing accuracy, not uncertainty in Passing Index V2 scores or league rankings.
 
-**Website:** HTML, CSS, JavaScript, GitHub Pages.
+## Research Validation
 
-**Lab concept:** ESP32 and sensor-based sports measurement.
+The analytical framework underwent computational consistency checks and sensitivity analysis.
 
-## Project Status
+### Independent Score Reconstruction
 
-- ScoutIQ Analytics research MVP: complete
-- Streamlit Analytics dashboard: deployed
-- GitHub Pages project website: deployed
-- ScoutIQ Lab: experimental prototype/concept
+All 200 Passing Index V2 scores and associated league rankings were independently reconstructed from the component metrics and established scoring methodology.
 
-## Research Limitations
+### Sensitivity Analysis
 
-ScoutIQ Analytics uses historical event data and
-role-relative scoring assumptions.
+Eight alternative weighting scenarios were evaluated across 102 La Liga player-club profiles to investigate ranking stability under different scoring assumptions.
 
-League-specific ranking populations are not directly
-comparable. Bootstrap uncertainty applies only to
-passing accuracy, and the Barcelona longitudinal
-study has incomplete match coverage in some seasons.
+### Source-Value Validation
+
+A collection of 102 La Liga analytical reports underwent 1,836 source-value validation checks, with zero detected mismatches.
+
+These results establish computational consistency within the evaluated research scope. They do not establish predictive accuracy or external scouting validity.
+
+## Barcelona Longitudinal Study
+
+A separate descriptive research study examines selected Barcelona midfielders across four seasons, from 2014/15 through 2017/18.
+
+The study investigates:
+
+- Passing involvement
+- Progressive passing performance
+- Passing accuracy
+- Positional role changes
+- Observed playing time and match coverage
+
+The longitudinal study is maintained separately from the league-relative Passing Index V2 rankings.
+
+## Technology Stack
+
+| Technology | Application |
+| --- | --- |
+| Python | Data processing and analytical development |
+| Pandas | Data transformation and aggregation |
+| NumPy | Numerical and statistical computation |
+| PyArrow | Parquet data storage |
+| Streamlit | Interactive analytics application |
+| HTML | Project website structure |
+| CSS | Website styling and responsive design |
+| JavaScript | Interactive website functionality |
+| GitHub Pages | Website deployment |
+| StatsBomb Open Data | Historical soccer event data source |
 
 ## Repository Structure
 
@@ -110,16 +141,60 @@ ScoutIQ/
     ├── README.md
     ├── .streamlit/
     │   └── config.toml
-    └── data/
-        ├── players.parquet
-        └── barcelona.parquet
+    ├── data/
+    │   ├── players.parquet
+    │   └── barcelona.parquet
+    └── research/
+        ├── methodology.md
+        └── findings.md
 ```
+
+## Project Status
+
+- Historical analytics research MVP: Complete
+- Passing Index V2 methodology: Complete
+- Statistical reliability analysis: Complete
+- Computational validation: Complete
+- Weight sensitivity analysis: Complete
+- Streamlit analytics application: Deployed
+- GitHub Pages project website: Deployed
+
+ScoutIQ is currently an academic research and portfolio project.
+
+## Research Limitations
+
+- Historical event data does not represent current-season player performance.
+- Passing Index V2 rankings are descriptive, not predictive.
+- League-relative scores are not directly comparable across different league populations.
+- Component weights are research design choices rather than parameters optimized through predictive modeling.
+- Bootstrap confidence intervals apply to passing accuracy, not composite scores or rankings.
+- The Barcelona longitudinal study has incomplete match coverage in some seasons.
+- Computational consistency does not establish external scouting validity.
+
+## Future Development
+
+Potential research and development directions include:
+
+- Expanded league and season coverage
+- Defensive and attacking performance metrics
+- Advanced tactical and positional analysis
+- Player similarity and recruitment research
+- Machine learning applications
+- Integration with appropriately licensed data sources
 
 ## Data Attribution
 
-Research uses StatsBomb Open Data.
-See the Analytics documentation for details.
+ScoutIQ research uses historical event data provided by [StatsBomb Open Data](https://github.com/statsbomb/open-data).
+
+The underlying data remains subject to StatsBomb's applicable terms and conditions. Commercial use and redistribution permissions are not assumed.
 
 ## License
 
-License selection pending.
+Project license selection is pending.
+
+Third-party data remains subject to its respective licensing terms.
+
+---
+
+**ScoutIQ — Understand the game. Scout smarter.**
+
